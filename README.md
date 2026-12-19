@@ -20,7 +20,8 @@ et chaque indice apparaît à l'instant où le joueur le prononce.
 - L'aperçu dans l'éditeur est dessiné par le même moteur de sous-titres que le rendu final
   (libass), et les tests le comparent au rendu image par image.
 
-**Mesure :** indices placés à 48 ms en moyenne du début réel du mot, sur des clips de test.
+**Mesure :** mots placés à 48 ms en moyenne de leur début, sur 298 mots dits par une voix de synthèse.
+De vraies voix sont plus difficiles, et la mesure reste à faire sur de vraies parties.
 
 Ce mode est la suite de [Undercover Video Maker](https://github.com/PierreBoudraa/undercoverEditing),
 réalisé pendant un hackathon.
@@ -52,7 +53,8 @@ flou ou des pixels.
   surprise.
 
 **Mesure :** sur 4 vidéos de parties, 99,87 % des 65 755 visages sont entièrement couverts par
-leur masque.
+leur masque. La référence est le même détecteur, passé sur chaque image : un visage qu'il ne voit
+pas du tout n'est donc pas compté.
 
 ## Technologies
 
